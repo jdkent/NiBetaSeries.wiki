@@ -1,2 +1,2 @@
 Welcome to the NiBetaSeries wiki!
-[asd](www.google.com)
+[asd](https://www.google.com)
